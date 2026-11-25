@@ -1,0 +1,10 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"destroy:rhodium_powder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:rhodium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:mashed_potato"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:crushed_raw_rhodium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aeroworks:pedal_module"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aeroworks:control_desk"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"farmersdelight:spruce_cabinet"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

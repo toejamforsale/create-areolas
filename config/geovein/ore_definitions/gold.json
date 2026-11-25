@@ -1,0 +1,17 @@
+{
+  "chunk_model_data_base": 3000,
+  "billet_model_data": 3100,
+  "density": 0.18,
+  "spawn_chance_per_region": 0.12,
+  "width": 24,
+  "height": 24,
+  "shape": "pipe",
+  "min_y": -64,
+  "max_y": 16,
+  "length": 160,
+  "deepslate_ore_block": "minecraft:deepslate_gold_ore",
+  "id": "gold",
+  "display_name": "Gold",
+  "source_ore_block": "minecraft:gold_ore",
+  "processed_item": "minecraft:gold_ingot"
+}

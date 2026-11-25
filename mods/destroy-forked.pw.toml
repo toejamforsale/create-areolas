@@ -1,0 +1,13 @@
+name = "Destroy Forked Unofficial: A Create Addon"
+filename = "destroy-1.21.1-0.4.8-eligibbs.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "67ce2f6af28529984065c04cc2eae7c1a433a23c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9610795
+project-id = 1743288

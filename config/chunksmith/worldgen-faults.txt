@@ -1,0 +1,21 @@
+Chunksmith - Worldgen Fault Report
+Generated: Wed, 25 Nov 2026 01:16:56 -0800
+Chunksmith generation task active: no
+Total faults this session: 11
+
+These are vanilla worldgen errors Chunksmith caught and kept out of the server log.
+Each is attributed to the structure/datapack being generated - report it to that mod's author.
+====================================================================
+
+mod/datapack: minecraft
+  total faults: 11
+  error types:
+    - block-attached entity: anchor more than 16 blocks from the entity x11
+  structures involved:
+    - minecraft:abandoned_camp_snowy_taiga x4
+    - minecraft:abandoned_camp_sparse_jungle x3
+    - minecraft:abandoned_camp_meadow x2
+    - minecraft:abandoned_camp_savanna x1
+    - minecraft:abandoned_camp_old_growth_birch_forest x1
+  sample broken chunks (up to 10): [-243,45] [-110,212] [-205,-75] [92,199] [-208,8] [-237,154]
+

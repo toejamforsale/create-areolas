@@ -1,0 +1,9 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"destroy:nickel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:nickel_powder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:stainless_steel_sheet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:stainless_steel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:fluorite"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:deepslate_fluorite_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

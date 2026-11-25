@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"tacz:attachment","components":"{\"minecraft:custom_data\":{AttachmentId:\"tacz:sight_okp7\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tacz:modern_kinetic_gun","components":"{\"minecraft:custom_data\":{GunCurrentAmmoCount:0,GunFireMode:\"UNKNOWN\",GunId:\"tacz:deagle_golden\",HasBulletInBarrel:0b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tacz:modern_kinetic_gun","components":"{\"minecraft:custom_data\":{GunCurrentAmmoCount:9,GunFireMode:\"SEMI\",GunId:\"tacz:deagle_golden\",HasBulletInBarrel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

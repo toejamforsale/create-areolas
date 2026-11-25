@@ -1,0 +1,11 @@
+{
+  "chunk_model_data_base": 1000,
+  "billet_model_data": 1100,
+  "spawn_chance_per_region": 0.4,
+  "max_y": 40,
+  "deepslate_ore_block": "minecraft:deepslate_copper_ore",
+  "id": "copper",
+  "display_name": "Copper",
+  "source_ore_block": "minecraft:copper_ore",
+  "processed_item": "minecraft:copper_ingot"
+}

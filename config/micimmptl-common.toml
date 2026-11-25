@@ -1,0 +1,23 @@
+#How the parts of a vehicle that pass BESIDE a portal frame (an L-shaped hull's arm) behave
+#while the vehicle straddles the portal.
+#STAY_REAL: the arm exists only where the vehicle really is - visible whole and solid there,
+#  not shown beside the far frame at all; it crosses in the instant the vehicle does.
+#SPLIT_AT_PLANE: the portal plane splits everything as if the doorway were infinite - the
+#  beyond-plane part (arm included) is drawn and standable at the far frame instead.
+#Both are self-consistent (seen = solid); on a server, set all sides the same.
+#Allowed Values: STAY_REAL, SPLIT_AT_PLANE
+straddleSideArms = "STAY_REAL"
+#Slow mouse look down while CinematicZoom is zoomed in, in proportion to the zoom.
+#Zooming shrinks the field of view but nothing scales the mouse, so vanilla turns the same
+#number of degrees per pixel however far you are zoomed - at 10x that is ten times as much
+#of what you can see per flick, which is why aiming while zoomed feels twitchy. CinematicZoom
+#has no setting of its own for this (its cinematic-camera option is mouse SMOOTHING, a
+#different thing). Does nothing when not zoomed, and nothing if CinematicZoom is absent.
+scaleLookWithZoom = true
+#How completely the slow-down follows the zoom. 1.0 = fully proportional (10x zoom turns at
+#a tenth speed), which keeps the apparent speed on screen identical to unzoomed. Lower values
+#keep some of the extra speed: 0.5 is a half-way compromise, 0.0 disables the effect.
+#Only used when scaleLookWithZoom is true.
+# Default: 1.0
+# Range: 0.0 ~ 1.0
+zoomLookStrength = 1.0

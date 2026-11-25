@@ -1,0 +1,9 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"aeronauticswinds:cut_sail","components":"{\"aeronauticswinds:sail_plan\":{corners:[{u:0.0f,v:0.0f},{u:5.0f,v:0.0f},{u:0.0f,v:9.0f}],kind:\"fore_and_aft\",luff_on_mast:1b,preset:\"bermuda\",spars:[\"foot\"]}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aeronauticswinds:cut_sail","components":"{\"aeronauticswinds:sail_plan\":{corners:[{u:0.0f,v:0.0f},{u:4.0f,v:0.0f},{u:1.5f,v:5.0f}],kind:\"staysail\",preset:\"staysail\",spars:[\"foot\"]}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aeronauticswinds:stay_fitting"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aeronauticswinds:cut_sail","components":"{\"aeronauticswinds:sail_plan\":{corners:[{u:-3.0f,v:-5.0f},{u:3.0f,v:-5.0f},{u:2.75f,v:0.0f},{u:-2.75f,v:0.0f}],kind:\"square\",preset:\"square\",spars:[\"head\"]}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aeronauticswinds:andesite_yard"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aeronauticswinds:flag"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

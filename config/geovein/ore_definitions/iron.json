@@ -1,0 +1,16 @@
+{
+  "chunk_model_data_base": 2000,
+  "billet_model_data": 2100,
+  "density": 0.28,
+  "spawn_chance_per_region": 0.55,
+  "width": 120,
+  "height": 64,
+  "min_y": -64,
+  "max_y": 48,
+  "length": 320,
+  "deepslate_ore_block": "minecraft:deepslate_iron_ore",
+  "id": "iron",
+  "display_name": "Iron",
+  "source_ore_block": "minecraft:iron_ore",
+  "processed_item": "minecraft:iron_ingot"
+}

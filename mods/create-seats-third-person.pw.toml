@@ -1,0 +1,13 @@
+name = "Create: Seats Third Person"
+filename = "createseatsthirdperson-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4Lb10hZS/versions/ue3SQonz/createseatsthirdperson-1.0.2.jar"
+hash-format = "sha512"
+hash = "9b7ebbf91243eaa1c2cc3e4e678df5db34737f194ca399469e285deb36f4b87a7e27b04511f266b8b7cc61b5ff6d4fdb2a519e9ab363c6b7c5dfc9cb2fb12a4f"
+
+[update]
+[update.modrinth]
+mod-id = "4Lb10hZS"
+version = "ue3SQonz"

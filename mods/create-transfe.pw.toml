@@ -1,0 +1,13 @@
+name = "Create: TransFE"
+filename = "transfe-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RE6mUHQL/versions/4TWrPQmO/transfe-1.1.1.jar"
+hash-format = "sha512"
+hash = "0c9c555a560a4b1936f7947878ad93bed9d3555ca0f93a47a472bd87d63b1c2b0726a56b2789fb099c82d5dfb57a15ca6791bb145058504124c4fb96db624d9f"
+
+[update]
+[update.modrinth]
+mod-id = "RE6mUHQL"
+version = "4TWrPQmO"

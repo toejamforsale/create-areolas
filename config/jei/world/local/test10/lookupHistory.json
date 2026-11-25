@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"destroy:nickel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:nickel_infused_beetroot_ashes"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"destroy:nickel_infused_beetroot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

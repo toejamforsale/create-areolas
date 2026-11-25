@@ -1,0 +1,13 @@
+name = "Essential Patcher"
+filename = "essentialpatcher-1.21.1-NeoForge-1.0.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1aEzsYFA/versions/JknQpsCL/essentialpatcher-1.21.1-NeoForge-1.0.10.jar"
+hash-format = "sha512"
+hash = "0365c14f37fa5806567a7e17ee1798270d75390a835ba5defb7934c85ec7a2a3f7160b88ef5e273817c533242ba285333ab697d96d55146f047f9756875d68f0"
+
+[update]
+[update.modrinth]
+mod-id = "1aEzsYFA"
+version = "JknQpsCL"
