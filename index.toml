@@ -1764,8 +1764,8 @@ hash = "040765d9054b9e341fd3a82683371faf864c15cab1ece7c6dcf37eb7f725ec49"
 metafile = true
 
 [[files]]
-file = "mods/petrolpark-library.pw.toml"
-hash = "c510f787b205e5fc6d11873b4ada5a8fa0627b471ccd485468f7164496e417c0"
+file = "mods/petrolpark.pw.toml"
+hash = "810cdae131108d4365b10fa5cbbbc8c10486dcda28a7e0f9d1ac0441b118f7c4"
 metafile = true
 
 [[files]]
