@@ -1700,7 +1700,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "bd5bff86bc51d20fe7588a954b90ee451e9fde418270d49b20ab72645944a8f9"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
