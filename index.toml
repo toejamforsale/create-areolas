@@ -1529,6 +1529,11 @@ hash = "210419599e24212d879f58d0b3bacb74dec6d64703f49f1c547440bf7705e942"
 metafile = true
 
 [[files]]
+file = "mods/create-compact-flap.pw.toml"
+hash = "8357524fb98d75ce1c11e1385744c1e4897ac0551c81f60ae437e5a52ed8d995"
+metafile = true
+
+[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "6ac362d60bc8b13e03a5b6b9cdf9c7676f65d3e89e87c66f18514e7ee164cdb0"
 metafile = true
@@ -1579,6 +1584,16 @@ hash = "2d2083fc8d2149da8c43947c9577f69dcd0d05abbddf7347e33e7bca3ca94e64"
 metafile = true
 
 [[files]]
+file = "mods/create-sky.pw.toml"
+hash = "49e7c04c2085f6f7fb5edaba14b9051f687a88a1a285947c8a4551628eca4c6d"
+metafile = true
+
+[[files]]
+file = "mods/create-split-the-atom.pw.toml"
+hash = "d0948a734be81a06172dba28e1be9903c3b7ea1c73a59455487da31c584e249b"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
 metafile = true
@@ -1595,7 +1610,7 @@ metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
-hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
@@ -1779,6 +1794,16 @@ hash = "e666e398b550d5720947f7b3255980386d6ef030c6a878721fa16143c0cdae5e"
 metafile = true
 
 [[files]]
+file = "mods/roxy.pw.toml"
+hash = "80b7a22b088aa75720dcd25ce6f71400c4605bd9e63aed1bc6eaceaef73e5cc1"
+metafile = true
+
+[[files]]
+file = "mods/ruminate.pw.toml"
+hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
+metafile = true
+
+[[files]]
 file = "mods/sable-create-aeronautics-collision-damage.pw.toml"
 hash = "eafd5e697346966c26bfde486b22d62e184764b56bdccada9a944086ab0f98e1"
 metafile = true
@@ -1826,6 +1851,16 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
+metafile = true
+
+[[files]]
+file = "mods/sprezs-far-view.pw.toml"
+hash = "0341033525ffe3aa1966736c9960a404113b6424072ea0cd0eaee7f48550d3ff"
+metafile = true
+
+[[files]]
+file = "mods/sprezs-realistic-terrain-generator.pw.toml"
+hash = "9c0fb8dc742deb4946b854ff1d2ec76f4170888828058c3e09258ce734713fbb"
 metafile = true
 
 [[files]]

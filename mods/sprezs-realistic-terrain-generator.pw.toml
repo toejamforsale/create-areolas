@@ -1,0 +1,13 @@
+name = "Sprez's Realistic Terrain Generator"
+filename = "srtg-1.0.2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "16a08a10fef5dd10589aae22279792e64ee9ba41"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10290177
+project-id = 1856502
