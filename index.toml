@@ -1459,11 +1459,6 @@ hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
 metafile = true
 
 [[files]]
-file = "mods/cdg-oil-info.pw.toml"
-hash = "86d2b924725de9ee2568c515f3537139c54c685ba9ad918ecedebc76904d40fc"
-metafile = true
-
-[[files]]
 file = "mods/connector.pw.toml"
 hash = "a38d72ca403e9064338be6e0cf69532768b0c1aba8f88703a8ce74c2734da522"
 metafile = true
@@ -1766,6 +1761,11 @@ metafile = true
 [[files]]
 file = "mods/offgrid.pw.toml"
 hash = "040765d9054b9e341fd3a82683371faf864c15cab1ece7c6dcf37eb7f725ec49"
+metafile = true
+
+[[files]]
+file = "mods/petrolpark-library.pw.toml"
+hash = "c510f787b205e5fc6d11873b4ada5a8fa0627b471ccd485468f7164496e417c0"
 metafile = true
 
 [[files]]
