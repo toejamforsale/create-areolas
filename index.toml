@@ -1897,3 +1897,12 @@ metafile = true
 file = "mods/yacl.pw.toml"
 hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
+
+[[files]]
+file = "mods/adlods_srtg_compat-1.0.0.jar"
+hash = "a3204a727dd24c400b9c7ffa33b968ee798479585e41b236f34a866a8f9a1bdb"
+
+
+[[files]]
+file = "mods/srtg-1.0.2+1.21.1-neoforge-modified.jar"
+hash = "51c42fad99714eb2de2f7ee578a4d5a8fe58391a337aab81aabc982618a5e80b"
