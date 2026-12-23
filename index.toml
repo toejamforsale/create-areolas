@@ -1404,11 +1404,6 @@ hash = "7fd99e9561534a62906b7692b6de79d947c36687490d7a8aee5c51d06f85ee12"
 metafile = true
 
 [[files]]
-file = "mods/aeronautics-winds-and-weather.pw.toml"
-hash = "f35dc37fc57372a24ee685faf28e4118efd5c93eb8222ec9f4488b367184fc8c"
-metafile = true
-
-[[files]]
 file = "mods/aileron.pw.toml"
 hash = "a86b49f3eebe85445b5e7c8f9a7ef1e8cb84fa84939fe1f2b933dfb5feb92926"
 metafile = true
