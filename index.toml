@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "README.md"
+hash = "bc968dade77c6b3034bf35d0cdeeaa77f90d1270fbafdd2eb3a52e9f89aa4111"
+
+[[files]]
 file = "config/CT_tablet_apps.json"
 hash = "2ad4414185df13191b8e9247bacfa39d0a19d7c6b10769b03dc4d7fd8a456685"
 
@@ -1394,6 +1398,10 @@ hash = "cf980158e8778e914d4672a38a9b20003398cb99ed59c6d3743624c2752aa312"
 metafile = true
 
 [[files]]
+file = "mods/adlods_srtg_compat-1.0.0.jar"
+hash = "a3204a727dd24c400b9c7ffa33b968ee798479585e41b236f34a866a8f9a1bdb"
+
+[[files]]
 file = "mods/aero_cam_sync.pw.toml"
 hash = "05d7fc1975485e44ed23c67f33d4f691523da2bacef29464f04433154929e6f8"
 metafile = true
@@ -1854,6 +1862,10 @@ hash = "9c0fb8dc742deb4946b854ff1d2ec76f4170888828058c3e09258ce734713fbb"
 metafile = true
 
 [[files]]
+file = "mods/srtg-1.0.2+1.21.1-neoforge-modified.jar"
+hash = "51c42fad99714eb2de2f7ee578a4d5a8fe58391a337aab81aabc982618a5e80b"
+
+[[files]]
 file = "mods/stackable127.pw.toml"
 hash = "4ac29c55b5bb425343f66be2e5a0e3f68d5f651b34f81bae4282bf5361f3f643"
 metafile = true
@@ -1892,12 +1904,3 @@ metafile = true
 file = "mods/yacl.pw.toml"
 hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
-
-[[files]]
-file = "mods/adlods_srtg_compat-1.0.0.jar"
-hash = "a3204a727dd24c400b9c7ffa33b968ee798479585e41b236f34a866a8f9a1bdb"
-
-
-[[files]]
-file = "mods/srtg-1.0.2+1.21.1-neoforge-modified.jar"
-hash = "51c42fad99714eb2de2f7ee578a4d5a8fe58391a337aab81aabc982618a5e80b"
