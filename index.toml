@@ -1794,11 +1794,6 @@ hash = "e666e398b550d5720947f7b3255980386d6ef030c6a878721fa16143c0cdae5e"
 metafile = true
 
 [[files]]
-file = "mods/roxy.pw.toml"
-hash = "80b7a22b088aa75720dcd25ce6f71400c4605bd9e63aed1bc6eaceaef73e5cc1"
-metafile = true
-
-[[files]]
 file = "mods/ruminate.pw.toml"
 hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
 metafile = true
