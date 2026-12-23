@@ -1862,10 +1862,6 @@ hash = "9c0fb8dc742deb4946b854ff1d2ec76f4170888828058c3e09258ce734713fbb"
 metafile = true
 
 [[files]]
-file = "mods/srtg-1.0.2+1.21.1-neoforge-modified.jar"
-hash = "da985e24e830d6c06e959c39f656ae2bdb54b9b7c209171a160acdddaf1cac6a"
-
-[[files]]
 file = "mods/stackable127.pw.toml"
 hash = "4ac29c55b5bb425343f66be2e5a0e3f68d5f651b34f81bae4282bf5361f3f643"
 metafile = true
