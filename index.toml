@@ -1863,7 +1863,7 @@ metafile = true
 
 [[files]]
 file = "mods/srtg-1.0.2+1.21.1-neoforge-modified.jar"
-hash = "51c42fad99714eb2de2f7ee578a4d5a8fe58391a337aab81aabc982618a5e80b"
+hash = "e185b6743b5c038a8856adba5ec585c8e5014ab39bfc7fc9e0723f8fb34232c2"
 
 [[files]]
 file = "mods/stackable127.pw.toml"
