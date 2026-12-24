@@ -1557,6 +1557,11 @@ hash = "58c95f948660f02e86e7255eb69bb03dfd7ddef3e901dd5b6afe769d0a56f8e9"
 metafile = true
 
 [[files]]
+file = "mods/create-offroad-narrow-roads.pw.toml"
+hash = "06688ebcb4d11f3dd8e3805e5207ac6e0a78bbafa880fb0f1ab76f251cf8bbd5"
+metafile = true
+
+[[files]]
 file = "mods/create-power-chip.pw.toml"
 hash = "d1954d851d6e9b632b497704d242f7689d31d8b9db8aae4b6b5c9f9ab6d2f520"
 metafile = true
